@@ -4,6 +4,8 @@
     <File Path="README.md" />
   </Folder>
   <Folder Name="/Solution Items/imgs/">
+    <File Path="imgs/SmartEat-thumbnail-4k.png" />
+    <File Path="imgs/SmartEat-thumbnail.png" />
     <File Path="imgs/SmartEatSettings.jpg" />
   </Folder>
   <Project Path="src/SmartEat/SmartEat.csproj" />
