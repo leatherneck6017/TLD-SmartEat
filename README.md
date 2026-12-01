@@ -17,6 +17,8 @@ Smart Eat adds an EAT hotkey that picks something sensible from your pack and ea
 
 Open OPTIONS > MOD SETTINGS > SMART EAT.
 
+![Smart Eat in MOD SETTINGS](imgs/SmartEatSettings.jpg)
+
 **HOTKEY**
 - **EAT KEY** (default unbound): the key that eats. Pick one that isn't already in use.
 - **SHOW PICKED FOOD** (default on): shows the picked food's name, condition and calories on screen, or SMART EAT: NOTHING TO EAT when there's nothing to pick. The MelonLoader log gets a line either way.
