@@ -1,5 +1,8 @@
 # Smart Eat
 
+[![Total Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-SmartEat/total.svg?label=total%20downloads)](https://github.com/leatherneck6017/TLD-SmartEat/releases)
+[![Latest Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-SmartEat/latest/total.svg?label=latest%20downloads)](https://github.com/leatherneck6017/TLD-SmartEat/releases/latest)
+
 <img width="960" height="540" alt="Smart Eat" src="imgs/SmartEat-thumbnail.png" />
 
 Smart Eat adds an EAT hotkey that picks something sensible from your pack and eats it, so you don't have to dig through the FOOD AND DRINK tab or the RADIAL. It skips drinks, raw meat, food that's about to make you sick, and food you'd rather save for its benefits. If you turn on preferred foods, it goes for those first, and finishes opened cans before starting new ones. It also tells you what it picked. If nothing qualifies, you'll hear the usual error sound and see SMART EAT: NOTHING TO EAT.
