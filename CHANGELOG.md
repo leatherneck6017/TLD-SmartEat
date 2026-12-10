@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0
+## [1.0.0] - 09-Dec-26
 
 - Settings are saved in `Mods/SmartEat/SmartEat.json`. An older `Mods/SmartEat.json` is moved there automatically.
 - First release of Smart Eat: an EAT hotkey that picks the best food you're carrying and eats it.

@@ -3,7 +3,7 @@
 [![Total Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-SmartEat/total.svg?label=total%20downloads)](https://github.com/leatherneck6017/TLD-SmartEat/releases)
 [![Latest Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-SmartEat/latest/total.svg?label=latest%20downloads)](https://github.com/leatherneck6017/TLD-SmartEat/releases/latest)
 
-<img width="960" height="540" alt="Smart Eat" src="imgs/SmartEat-thumbnail.png" />
+<img width="960" height="540" alt="Smart Eat" src="imgs/SmartEat-thumbnail.jpg" />
 
 Smart Eat adds an EAT hotkey that picks something sensible from your pack and eats it, so you don't have to dig through the FOOD AND DRINK tab or the RADIAL. It skips drinks, raw meat, food that's about to make you sick, and food you'd rather save for its benefits. If you turn on preferred foods, it goes for those first, and finishes opened cans before starting new ones. It also tells you what it picked. If nothing qualifies, you'll hear the usual error sound and see SMART EAT: NOTHING TO EAT.
 
@@ -86,6 +86,8 @@ Smart Eat works fine next to ExtraHotkeysReborn. Just leave that mod's EAT FOOD 
 
 ## Installation
 
+<details><summary>Instructions</summary>
+
 1. Download the latest release and extract it.
 2. Copy the `SmartEat` folder into your game's `Mods` folder (for example, `E:\SteamLibrary\steamapps\common\TheLongDark\Mods`), so it looks like this:
 
@@ -101,6 +103,8 @@ Smart Eat works fine next to ExtraHotkeysReborn. Just leave that mod's EAT FOOD 
 3. Make sure ModSettings is installed too.
 4. Launch the game and set your EAT KEY under OPTIONS > MOD SETTINGS > SMART EAT.
 
+</details>
+
 ## Credits
 
 - Hinterland Studio for creating this amazing game
@@ -111,10 +115,14 @@ Smart Eat works fine next to ExtraHotkeysReborn. Just leave that mod's EAT FOOD 
 
 ## Building from Source
 
+<details><summary>Instructions</summary>
+
 1. Clone or open the project in Visual Studio / .NET SDK targeting `net6.0`.
 2. Update `TLDPath` in `src/SmartEat/SmartEat.csproj` to point to your The Long Dark installation directory (currently set to `E:\SteamLibrary\steamapps\common\TheLongDark`).
 3. Build the project so references from `$(TLDPath)\MelonLoader\net6\*.dll`, `$(TLDPath)\MelonLoader\Il2CppAssemblies\*.dll` and `$(TLDPath)\Mods\ModSettings.dll` resolve.
 4. On a successful build, `BuildActions.targets` copies `SmartEat.dll` and `manifest.json` into `Mods\SmartEat\` automatically.
+
+</details>
 
 ## Issues
 
